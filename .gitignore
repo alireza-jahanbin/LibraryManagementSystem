@@ -1,0 +1,17 @@
+
+.vs/
+
+
+bin/
+obj/
+
+
+*.user
+*.suo
+
+
+*.cache
+*.log
+
+
+appsettings.Development.json
